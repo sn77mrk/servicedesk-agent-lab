@@ -1,0 +1,243 @@
+{
+ "nlu": {
+  "test_seen": {
+   "n": 159,
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "top_confusions": [],
+   "confidence_sweep": [
+    {
+     "threshold": 0.0,
+     "coverage": 1.0,
+     "accuracy_when_answered": 1.0
+    },
+    {
+     "threshold": 0.3,
+     "coverage": 1.0,
+     "accuracy_when_answered": 1.0
+    },
+    {
+     "threshold": 0.45,
+     "coverage": 1.0,
+     "accuracy_when_answered": 1.0
+    },
+    {
+     "threshold": 0.6,
+     "coverage": 1.0,
+     "accuracy_when_answered": 1.0
+    },
+    {
+     "threshold": 0.75,
+     "coverage": 1.0,
+     "accuracy_when_answered": 1.0
+    }
+   ]
+  },
+  "test_unseen": {
+   "n": 264,
+   "accuracy": 0.731,
+   "macro_f1": 0.728,
+   "top_confusions": [
+    {
+     "gold": "vpn_issue",
+     "pred": "access_request",
+     "n": 12
+    },
+    {
+     "gold": "email_problem",
+     "pred": "hardware_issue",
+     "n": 11
+    },
+    {
+     "gold": "out_of_scope",
+     "pred": "software_install",
+     "n": 10
+    },
+    {
+     "gold": "hardware_issue",
+     "pred": "out_of_scope",
+     "n": 10
+    },
+    {
+     "gold": "meeting_room",
+     "pred": "email_problem",
+     "n": 10
+    }
+   ],
+   "confidence_sweep": [
+    {
+     "threshold": 0.0,
+     "coverage": 1.0,
+     "accuracy_when_answered": 0.731
+    },
+    {
+     "threshold": 0.3,
+     "coverage": 0.811,
+     "accuracy_when_answered": 0.846
+    },
+    {
+     "threshold": 0.45,
+     "coverage": 0.667,
+     "accuracy_when_answered": 0.932
+    },
+    {
+     "threshold": 0.6,
+     "coverage": 0.53,
+     "accuracy_when_answered": 0.979
+    },
+    {
+     "threshold": 0.75,
+     "coverage": 0.443,
+     "accuracy_when_answered": 1.0
+    }
+   ]
+  }
+ },
+ "conversations": {
+  "seen_phrasing": {
+   "n": 159,
+   "correct_outcome": 1.0,
+   "by_intent": {
+    "password_reset": 1.0,
+    "vpn_issue": 1.0,
+    "software_install": 1.0,
+    "access_request": 1.0,
+    "hardware_issue": 1.0,
+    "email_problem": 1.0,
+    "printer_issue": 1.0,
+    "meeting_room": 1.0,
+    "ticket_status": 1.0,
+    "human_request": 1.0,
+    "out_of_scope": 1.0
+   },
+   "outcomes": {
+    "resolved": 30,
+    "handover": 19,
+    "deflected": 13,
+    "ticket": 77,
+    "status": 20
+   },
+   "avg_turns": 1.57,
+   "p95_turn_ms": 1.58
+  },
+  "unseen_phrasing": {
+   "n": 264,
+   "correct_outcome": 0.659,
+   "by_intent": {
+    "password_reset": 0.583,
+    "vpn_issue": 0.25,
+    "software_install": 0.958,
+    "access_request": 1.0,
+    "hardware_issue": 0.5,
+    "email_problem": 0.5,
+    "printer_issue": 0.5,
+    "meeting_room": 0.75,
+    "ticket_status": 0.708,
+    "human_request": 1.0,
+    "out_of_scope": 0.5
+   },
+   "outcomes": {
+    "status": 17,
+    "ticket": 95,
+    "resolved": 31,
+    "handover": 109,
+    "deflected": 12
+   },
+   "avg_turns": 1.64,
+   "p95_turn_ms": 1.6
+  }
+ },
+ "month": {
+  "assumptions": "Traffic, user behaviour (P_SOLVE) and ticket resolution times are SIMULATED with fixed parameters; only the bot and the store are real code.",
+  "conversations": 1500,
+  "outcomes": {
+   "resolved": 273,
+   "ticket": 709,
+   "deflected": 101,
+   "handover": 349,
+   "status": 68
+  },
+  "containment_rate": 0.295,
+  "self_service_resolution_rate": 0.182,
+  "handover_rate": 0.233,
+  "ticket_rate": 0.473,
+  "top_intents": [
+   [
+    "password_reset",
+    313
+   ],
+   [
+    "software_install",
+    196
+   ],
+   [
+    "vpn_issue",
+    170
+   ],
+   [
+    "access_request",
+    168
+   ],
+   [
+    "out_of_scope",
+    142
+   ],
+   [
+    "email_problem",
+    125
+   ]
+  ],
+  "daily_volume": {
+   "2026-11-02": 84,
+   "2026-11-03": 55,
+   "2026-11-04": 77,
+   "2026-11-05": 85,
+   "2026-11-06": 75,
+   "2026-11-09": 63,
+   "2026-11-10": 74,
+   "2026-11-11": 54,
+   "2026-11-12": 68,
+   "2026-11-13": 85,
+   "2026-11-16": 64,
+   "2026-11-17": 69,
+   "2026-11-18": 69,
+   "2026-11-19": 62,
+   "2026-11-20": 72,
+   "2026-11-23": 57,
+   "2026-11-24": 76,
+   "2026-11-25": 44,
+   "2026-11-26": 59,
+   "2026-11-27": 68,
+   "2026-11-30": 77,
+   "2026-12-01": 63
+  },
+  "tickets": {
+   "total": 1135,
+   "by_queue": {
+    "Service Desk L1": 626,
+    "Access Management": 274,
+    "Hardware": 68,
+    "Network": 80,
+    "Messaging": 51,
+    "Security Review": 36
+   },
+   "by_priority": {
+    "P4": 728,
+    "P3": 292,
+    "P2": 115
+   }
+  },
+  "sla": {
+   "breach_rate": 0.156,
+   "by_priority": {
+    "P2": 0.322,
+    "P3": 0.243,
+    "P4": 0.095
+   }
+  },
+  "handover_reasons": {
+   "low-confidence-twice": 308,
+   "user-asked-for-a-person": 41
+  }
+ }
+}
