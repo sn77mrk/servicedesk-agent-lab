@@ -1,5 +1,7 @@
 # servicedesk-agent-lab
 
+[![ci](https://github.com/sn77mrk/servicedesk-agent-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/sn77mrk/servicedesk-agent-lab/actions/workflows/ci.yml)
+
 An **IT service desk conversational agent** built from scratch in Python: intents, dialogue flows with slots, self-service answers, **queues and SLA-based priorities**, an **ITSM ticket store** (workflow, history, idempotent create), a **hand-over to a human with the full transcript**, tests at several levels, **analytics and a dashboard**, and technical documentation.
 It is the kind of thing a chatbot platform (Copilot Studio, BMC Helix and similar) provides as configuration; here every part is code that can be tested. **None of those platforms was used.**
 
